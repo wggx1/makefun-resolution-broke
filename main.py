@@ -1,3 +1,4 @@
+# Entry program for a make.fun bounty.
 """Write the entry line to /output/entry.txt."""
 import os
 
